@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aesthetic Birthday Wish</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: hidden;
+      background: #fef6f9;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      position: relative;
+    }
+
+    .card {
+      max-width: 700px;
+      padding: 40px;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1, h2 {
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.7);
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+    }
+
+    p {
+      color: #fff;
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 10px;
+      background: #fff;
+      color: #ff6f91;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff6f91;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* Different page backgrounds */
+    #page1 { background: linear-gradient(135deg, #ff9a9e, #fad0c4); }
+    #page2 { background: linear-gradient(135deg, #a18cd1, #fbc2eb); }
+    #page3 { background: linear-gradient(135deg, #84fab0, #8fd3f4); }
+    #page4 { background: linear-gradient(135deg, #fccb90, #d57eeb); }
+    #page5 { background: linear-gradient(135deg, #f6d365, #fda085); }
+    #page6 { background: linear-gradient(135deg, #5ee7df, #b490ca); }
+    #page7 { background: linear-gradient(135deg, #ff758c, #ff7eb3); }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      width: 20px;
+      height: 20px;
+      background: rgba(255,255,255,0.7);
+      transform: rotate(45deg);
+      animation: float 8s linear infinite;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: rgba(255,255,255,0.7);
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -10px; left: 0; }
+    .heart::after { left: -10px; top: 0; }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(45deg); opacity: 1; }
+      100% { transform: translateY(-110vh) rotate(45deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page 1 -->
+  <section id="page1">
+    <div class="card">
+      <h1>🎉 Happy Birthday 🎂</h1>
+      <p>Today is not just a day, it is a celebration of your beautiful soul. May your smile shine brighter than ever and your heart be filled with endless happiness.</p>
+      <a href="#page2" class="btn">Next Page</a>
+    </div>
+  </section>
+
+  <!-- Page 2 -->
+  <section id="page2">
+    <div class="card">
+      <h2>A Special Wish 💜</h2>
+      <p>On your birthday, I wish you dreams that come true, adventures that make your heart race, and moments that become unforgettable memories.</p>
+      <a href="#page3" class="btn">Next Page</a>
+    </div>
+  </section>
+
+  <!-- Page 3 -->
+  <section id="page3">
+    <div class="card">
+      <h2>You Are Amazing ✨</h2>
+      <p>Your kindness, laughter, and warmth make the world a better place. Never forget how truly special and loved you are.</p>
+      <a href="#page4" class="btn">Next Page</a>
+    </div>
+  </section>
+
+  <!-- Page 4 -->
+  <section id="page4">
+    <div class="card">
+      <h2>A Year of Joy 🌸</h2>
+      <p>May this new year of your life bring countless opportunities, beautiful surprises, and happiness beyond imagination.</p>
+      <a href="#page5" class="btn">Next Page</a>
+    </div>
+  </section>
+
+  <!-- Page 5 -->
+  <section id="page5">
+    <div class="card">
+      <h2>Cherished Memories 📸</h2>
+      <p>Every laugh, every smile, and every shared moment with you is a treasure that will always be remembered with love.</p>
+      <a href="#page6" class="btn">Next Page</a>
+    </div>
+  </section>
+
+  <!-- Page 6 -->
+  <section id="page6">
+    <div class="card">
+      <h2>Keep Shining 🌟</h2>
+      <p>May you continue to inspire everyone around you with your beautiful spirit and positive energy.</p>
+      <a href="#page7" class="btn">Final Page</a>
+    </div>
+  </section>
+
+  <!-- Page 7 -->
+  <section id="page7">
+    <div class="card">
+      <h1>With All My Heart ❤️</h1>
+      <p>Happy Birthday to the most wonderful person! May your life be filled with love, laughter, success, and all the happiness your heart can hold.</p>
+      <p>Enjoy your special day to the fullest — you deserve nothing but the best! 🎂✨</p>
+      <a href="#page1" class="btn">Start Again</a>
+    </div>
+  </section>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left:10%; animation-duration:7s;"></div>
+  <div class="heart" style="left:25%; animation-duration:5s;"></div>
+  <div class="heart" style="left:40%; animation-duration:8s;"></div>
+  <div class="heart" style="left:55%; animation-duration:6s;"></div>
+  <div class="heart" style="left:70%; animation-duration:9s;"></div>
+  <div class="heart" style="left:85%; animation-duration:7s;"></div>
+
+</body>
+</html>
